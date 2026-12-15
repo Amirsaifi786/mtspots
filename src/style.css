@@ -1,0 +1,57 @@
+*{box-sizing:border-box}
+body{margin:0}
+#root{display:flex;flex-wrap:wrap;gap:16px;padding:16px;font:14px Arial,sans-serif;background:#eef1ee;color:#222}
+.panel{flex:1;min-width:320px;background:#fff;padding:16px;border-radius:8px}
+.panel h2{font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+input,select{width:100%;padding:7px;border:1px solid #bbb;border-radius:4px}
+button{padding:9px 14px;margin-top:8px;border:0;border-radius:4px;background:#2f6b3a;color:#fff;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid #ddd;padding:8px 0}
+.row img{width:56px}.row label{width:80px;font-size:12px}.row b{min-width:100px}
+.preview{overflow-x:auto;max-width:100%}
+#bill{width:730px;background:#fff;padding:20px;font-size:12px}
+#bill header{display:flex;justify-content:space-between;border-bottom:2px solid #2f6b3a}
+#bill h1{margin:0;color:#2f6b3a}#bill h2{margin:0}
+.right{text-align:right}.center{text-align:center}
+.party{border:1px solid #999;border-radius:6px;padding:8px;margin:12px 0}
+table{width:100%;border-collapse:collapse}
+th{background:#333a45;color:#fff}th,td{border:1px solid #bbb;padding:5px;text-align:center}
+td img{width:70px}
+.swatch{display:inline-block;width:28px;height:28px;border-radius:4px}
+#totals{width:300px;margin:12px 0 12px auto}
+#totals div{display:flex;justify-content:space-between;padding:5px 8px}
+#totals .final{background:#333a45;color:#fff;font-weight:bold}
+#totals .due{background:#2f6b3a;color:#fff;font-weight:bold}
+.colors{position:relative;width:100px}
+.colors summary{list-style:none;cursor:pointer;border:1px solid #bbb;border-radius:4px;padding:7px}
+.colors>div{position:absolute;z-index:5;width:150px;max-height:220px;overflow:auto;background:#fff;border:1px solid #bbb}
+.colors div button{display:block;width:100%;margin:0;background:#fff;color:#222;text-align:left}
+.colors div button:hover{background:#eee}
+.colors i{display:inline-block;width:18px;height:18px;margin-right:6px;vertical-align:middle;border-radius:3px}
+
+#bill header{border-bottom:1px solid #ddd;padding-bottom:12px;gap:12px}
+.brand{display:flex;gap:12px}.brand img{width:64px;height:63px}
+#bill h1{color:#1f2d3d;font-size:20px}#bill header p{margin:4px 0}.brand p{max-width:330px}
+#bill h2{font-size:24px;color:#1f2d3d}.official{color:#8a6d2f;font-weight:bold;letter-spacing:2px;font-size:10px}
+.parties{display:flex;gap:10px;margin:14px 0}.party{flex:1;margin:0;line-height:1.6;border-color:#ddd}
+.party small{color:#8a6d2f;font-weight:bold}.party strong{font-size:14px}
+#bill th{background:#fff;color:#999;font-size:10px;text-transform:uppercase}
+#bill th,#bill td{border:0;border-bottom:1px solid #ddd;padding:6px 4px}
+#bill td img{width:40px;height:40px;object-fit:cover}
+#totals{border:1px solid #ddd;border-radius:8px;padding:6px}
+#totals .final {
+    background: #2ddd21;
+    color: #ffffff;
+    font-size: 17px;
+}
+#totals .due {
+    background: black;
+    color: #ffffff;
+    font-size: 16px;
+}
+.foot{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #ddd;padding-top:10px}
+.sign{text-align:right;white-space:nowrap}
+.plist{max-height:300px;overflow:auto;border:1px solid #bbb;border-radius:4px}
+.plist button{display:flex;gap:10px;align-items:center;width:100%;margin:0;background:#fff;color:#222;border-bottom:1px solid #eee;border-radius:0;text-align:left}
+.plist button:hover{background:#eaf3ec}.plist img{width:52px;height:52px;object-fit:cover}
+.row select{width:90px}
